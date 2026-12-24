@@ -6,7 +6,6 @@ A lightweight KOReader plugin for reMarkable 2 that automatically switches scree
 
 - Checks `/sys/class/input/input*/name` for `rM_Keyboard` on startup, resume, and every 2 seconds.
 - Switches to landscape (`270° CCW` by default, configurable to `90° CW` in **Screen → Type Folio Auto-Rotate**) when `rM_Keyboard` is present, and back to portrait (`0°`) when removed.
-- Allows configuring separate **Portrait DPI** and **Landscape DPI** (or `Auto`) under **Screen → Type Folio Auto-Rotate**.
 
 ## Installation
 
